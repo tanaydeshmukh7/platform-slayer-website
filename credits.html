@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Credits & Licensing — Platform Slayer</title>
+  <meta name="description" content="Licensing details and creative attributions for assets used in Platform Slayer, including sprites, audio, music, and fonts.">
+  <link rel="icon" type="image/png" href="images/knight.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .credit-section {
+      background: var(--gradient-card);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      margin-bottom: 40px;
+      backdrop-filter: blur(10px);
+    }
+    .credit-title {
+      font-family: var(--font-pixel);
+      font-size: 1.2rem;
+      color: var(--accent-gold);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid var(--border-glass);
+      padding-bottom: 12px;
+    }
+    .credit-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      border-bottom: 1px solid rgba(120, 80, 255, 0.1);
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .credit-item:last-child {
+      border-bottom: none;
+    }
+    .credit-info h4 {
+      font-size: 1.05rem;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+    .credit-info p {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+    .credit-link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      background: rgba(168, 85, 247, 0.1);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-sm);
+      color: var(--primary-light);
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: all var(--transition-fast);
+    }
+    .credit-link-btn:hover {
+      background: var(--primary);
+      color: white;
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+    .license-badge {
+      display: inline-block;
+      padding: 6px 12px;
+      background: rgba(74, 222, 128, 0.1);
+      border: 1px solid var(--accent-green);
+      color: var(--accent-green);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-pixel);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-particles"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/knight.png" alt="Platform Slayer Knight">
+        <span>Platform Slayer</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="story.html">Story</a>
+        <a href="gameplay.html">Gameplay</a>
+        <a href="download.html">Download</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="credits.html" class="active">Credits</a>
+        <a href="download.html" class="nav-download-btn" data-download>⬇ Download</a>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1>Credits & License</h1>
+    <p>Honoring the creators who provided resources for Platform Slayer</p>
+  </header>
+
+  <section class="section">
+    <div class="container" style="max-width: 900px;">
+      
+      <!-- General Note -->
+      <div class="credit-section reveal" style="border-left: 4px solid var(--primary);">
+        <h3 class="credit-title" style="color: var(--primary-light);">
+          <span>📦</span> Pack Modification
+        </h3>
+        <p style="color: var(--text-secondary); line-height: 1.8;">
+          All assets used in the <strong>Platform Slayer</strong> game pack have been carefully curated, repackaged, and in many cases modified by the awesome team at <strong>Brackeys</strong> to provide a seamless learning and gameplay experience.
+        </p>
+      </div>
+
+      <!-- License Section -->
+      <div class="credit-section reveal">
+        <h3 class="credit-title" style="color: var(--accent-green);">
+          <span>📄</span> Game License Details
+        </h3>
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 20px;">
+          <div style="flex: 1; min-width: 280px;">
+            <p style="color: var(--text-secondary); margin-bottom: 16px;">
+              The game resources are distributed under the <strong>Creative Commons Zero (CC0)</strong> public domain license.
+            </p>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">
+              This means you can copy, modify, distribute, and perform the work, even for commercial purposes, all without asking permission.
+            </p>
+          </div>
+          <div>
+            <span class="license-badge">Creative Commons CC0</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sprite Art Credits -->
+      <div class="credit-section reveal">
+        <h3 class="credit-title">
+          <span>🎨</span> Sprite Art & Graphics
+        </h3>
+        
+        <div class="credit-item">
+          <div class="credit-info">
+            <h4>Knight Hero Sprite</h4>
+            <p>Created by analogStudios_</p>
+          </div>
+          <a href="https://analogstudios.itch.io/camelot" target="_blank" class="credit-link-btn" rel="noopener">
+            View on itch.io ↗
+          </a>
+        </div>
+
+        <div class="credit-item">
+          <div class="credit-info">
+            <h4>Slime Enemies</h4>
+            <p>Created by analogStudios_</p>
+          </div>
+          <a href="https://analogstudios.itch.io/dungeonsprites" target="_blank" class="credit-link-btn" rel="noopener">
+            View on itch.io ↗
+          </a>
+        </div>
+
+        <div class="credit-item">
+          <div class="credit-info">
+            <h4>Platforms & Coins</h4>
+            <p>Created by analogStudios_</p>
+          </div>
+          <a href="https://analogstudios.itch.io/four-seasons-platformer-sprites" target="_blank" class="credit-link-btn" rel="noopener">
+            View on itch.io ↗
+          </a>
+        </div>
+
+        <div class="credit-item">
+          <div class="credit-info">
+            <h4>World Tileset & Fruit Collectibles</h4>
+            <p>Created by RottingPixels (originally 16x16 Four Seasons platformer tileset)</p>
+          </div>
+          <a href="https://rottingpixels.itch.io/four-seasons-platformer-tileset-16x16free" target="_blank" class="credit-link-btn" rel="noopener">
+            View on itch.io ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Audio & Music Credits -->
+      <div class="credit-section reveal">
+        <h3 class="credit-title" style="color: var(--secondary);">
+          <span>🎵</span> Sound Effects & Music
+        </h3>
+        
+        <div class="credit-item">
+          <div class="credit-info">
+            <h4>Sound Effects (SFX)</h4>
+            <p>Coin collection, jump, hurt, power-up, and explosion sounds</p>
+            <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px;">Created by Brackeys & Asbjørn Thirslund</p>
+          </div>
+        </div>
+
+        <div class="credit-item">
+          <div class="credit-info">
+            <h4>Original Sound Track (OST)</h4>
+            <p>"Time for Adventure" background music theme</p>
+            <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px;">Composed by Brackeys & Sofia Thirslund</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fonts -->
+      <div class="credit-section reveal">
+        <h3 class="credit-title" style="color: var(--accent-orange);">
+          <span>🔤</span> Typography
+        </h3>
+        
+        <div class="credit-item">
+          <div class="credit-info">
+            <h4>Pixel Operator Font family</h4>
+            <p>Created by Jayvee Enaguas - HarvettFox96</p>
+          </div>
+          <a href="https://www.dafont.com/pixel-operator.font" target="_blank" class="credit-link-btn" rel="noopener">
+            View on DaFont ↗
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="images/knight.png" alt="Platform Slayer">
+            <span>Platform Slayer</span>
+          </a>
+          <p>A retro-inspired 2D platformer built with Godot 4.6. Slash slimes, collect coins, and conquer platforms!</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="story.html">Story</a>
+          <a href="gameplay.html">Gameplay</a>
+        </div>
+        <div class="footer-col">
+          <h4>Download</h4>
+          <a href="download.html">Windows (.exe)</a>
+          <a href="download.html">System Reqs</a>
+        </div>
+        <div class="footer-col">
+          <h4>Community</h4>
+          <a href="feedback.html">Feedback</a>
+          <a href="credits.html">Credits</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Platform Slayer. All assets licensed under <a href="credits.html" class="credits-link">CC0</a>. 
+        Sprites by analogStudios_ &bull; Music by Sofia Thirslund &bull; Built with Godot Engine</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
