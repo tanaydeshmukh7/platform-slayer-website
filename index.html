@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Platform Slayer — Epic 2D Platformer Adventure</title>
+  <meta name="description" content="Platform Slayer is an action-packed 2D platformer where you play as a brave knight, battling slimes, collecting coins, and conquering treacherous platforms. Download free for Windows!">
+  <link rel="icon" type="image/png" href="images/knight.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Particles -->
+  <div class="bg-particles"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/knight.png" alt="Platform Slayer Knight">
+        <span>Platform Slayer</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="story.html">Story</a>
+        <a href="gameplay.html">Gameplay</a>
+        <a href="download.html">Download</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="download.html" class="nav-download-btn" data-download>⬇ Download</a>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <img src="images/hero_banner.jpg" alt="Platform Slayer Banner" class="hero-bg-image">
+    <div class="hero-overlay"></div>
+
+    <!-- Floating Sprites -->
+    <img src="images/slime_green.png" class="floating-sprite" style="top: 20%; left: 8%; width: 48px; animation-delay: 0s;" alt="">
+    <img src="images/coin.png" class="floating-sprite" style="top: 30%; right: 12%; width: 24px; animation-delay: 2s;" alt="">
+    <img src="images/slime_purple.png" class="floating-sprite" style="bottom: 25%; left: 15%; width: 40px; animation-delay: 4s;" alt="">
+    <img src="images/coin.png" class="floating-sprite" style="top: 60%; right: 8%; width: 20px; animation-delay: 1s;" alt="">
+    <img src="images/fruit.png" class="floating-sprite" style="bottom: 35%; right: 20%; width: 32px; animation-delay: 3s;" alt="">
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Built with Godot 4.6 &bull; Free to Play
+      </div>
+      <h1 class="hero-title">
+        <span class="text-gradient">Platform</span><br>
+        <span class="text-gold">Slayer</span>
+      </h1>
+      <p class="hero-description">
+        Embark on an epic adventure as a brave knight, battling through hordes of slimes, 
+        collecting golden coins, and conquering treacherous platforms in this retro-inspired 
+        2D platformer.
+      </p>
+      <div class="hero-actions">
+        <a href="download.html" class="btn-primary" data-download>
+          ⬇ Download Now
+        </a>
+        <a href="story.html" class="btn-secondary">
+          📖 Read the Story
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-value">FREE</span>
+          <span class="stat-label">Price</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">101 MB</span>
+          <span class="stat-label">File Size</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">PC</span>
+          <span class="stat-label">Platform</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section" id="features">
+    <div class="container">
+      <h2 class="section-title reveal">Game Features</h2>
+      <p class="section-subtitle reveal">Everything that makes Platform Slayer an unforgettable adventure</p>
+
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">⚔️</div>
+          <h3>Knight Combat</h3>
+          <p>Play as a fearless knight with smooth idle, run, roll, hit, and death animations. Master your moves to survive!</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">👾</div>
+          <h3>Slime Enemies</h3>
+          <p>Face off against cunning green and purple slimes that patrol platforms. They're smarter than they look!</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🪙</div>
+          <h3>Coin Collection</h3>
+          <p>Scatter across levels are golden coins waiting to be collected. Track your score and aim for 100% completion.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🍎</div>
+          <h3>Power-up Fruits</h3>
+          <p>Discover hidden fruits throughout the world that grant special abilities and bonus points to our brave knight.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🎵</div>
+          <h3>Adventure Music</h3>
+          <p>Immerse yourself in "Time for Adventure" — an original soundtrack that captures the spirit of exploration.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🌍</div>
+          <h3>Rich World</h3>
+          <p>Explore diverse environments with seasonal tilesets, lush forests, desert lands, and icy mountains.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Characters Section -->
+  <section class="section" style="padding-top: 40px;">
+    <div class="container">
+      <h2 class="section-title reveal">Meet the Characters</h2>
+      <p class="section-subtitle reveal">The heroes and villains of Platform Slayer</p>
+      
+      <div class="sprite-showcase reveal">
+        <div class="sprite-item">
+          <div class="sprite-frame">
+            <img src="images/knight.png" alt="Knight Hero">
+          </div>
+          <div class="label">The Knight</div>
+          <div class="role">⭐ Hero</div>
+        </div>
+        <div class="sprite-item">
+          <div class="sprite-frame" style="border-color: rgba(74, 222, 128, 0.3);">
+            <img src="images/slime_green.png" alt="Green Slime">
+          </div>
+          <div class="label">Green Slime</div>
+          <div class="role">💀 Villain</div>
+        </div>
+        <div class="sprite-item">
+          <div class="sprite-frame" style="border-color: rgba(168, 85, 247, 0.3);">
+            <img src="images/slime_purple.png" alt="Purple Slime">
+          </div>
+          <div class="label">Purple Slime</div>
+          <div class="role">💀 Elite Villain</div>
+        </div>
+        <div class="sprite-item">
+          <div class="sprite-frame" style="border-color: rgba(251, 191, 36, 0.3);">
+            <img src="images/coin.png" alt="Gold Coin">
+          </div>
+          <div class="label">Gold Coin</div>
+          <div class="role">💰 Collectible</div>
+        </div>
+        <div class="sprite-item">
+          <div class="sprite-frame" style="border-color: rgba(248, 113, 113, 0.3);">
+            <img src="images/fruit.png" alt="Fruit Power-up">
+          </div>
+          <div class="label">Fruits</div>
+          <div class="role">✨ Power-up</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots Section -->
+  <section class="section" style="padding-top: 40px;">
+    <div class="container">
+      <h2 class="section-title reveal">Screenshots</h2>
+      <p class="section-subtitle reveal">A glimpse into the world of Platform Slayer</p>
+
+      <div class="gallery-grid reveal">
+        <div class="gallery-item">
+          <img src="images/hero_banner.jpg" alt="Platform Slayer World">
+          <div class="gallery-label">The Kingdom Under Siege</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/gameplay_screenshot.jpg" alt="Gameplay Screenshot">
+          <div class="gallery-label">Jump & Slash Action</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/story_scene.jpg" alt="Story Scene">
+          <div class="gallery-label">The Knight's Quest Begins</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/features_showcase.jpg" alt="Features">
+          <div class="gallery-label">Characters & Collectibles</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Download CTA -->
+  <section class="section download-section">
+    <div class="container">
+      <div class="download-card reveal">
+        <div class="download-icon">🎮</div>
+        <h2>Ready to Slay?</h2>
+        <p>Download Platform Slayer now and begin your epic adventure. Free for Windows!</p>
+        <a href="download.html" class="btn-primary" data-download>
+          ⬇ Download for Windows
+        </a>
+        <div class="download-meta">
+          <div class="download-meta-item">
+            <div class="label">Version</div>
+            <div class="value">1.0</div>
+          </div>
+          <div class="download-meta-item">
+            <div class="label">Size</div>
+            <div class="value">~101 MB</div>
+          </div>
+          <div class="download-meta-item">
+            <div class="label">Engine</div>
+            <div class="value">Godot 4.6</div>
+          </div>
+          <div class="download-meta-item">
+            <div class="label">License</div>
+            <div class="value">CC0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="images/knight.png" alt="Platform Slayer">
+            <span>Platform Slayer</span>
+          </a>
+          <p>A retro-inspired 2D platformer built with Godot 4.6. Slash slimes, collect coins, and conquer platforms!</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="story.html">Story</a>
+          <a href="gameplay.html">Gameplay</a>
+        </div>
+        <div class="footer-col">
+          <h4>Download</h4>
+          <a href="download.html">Windows (.exe)</a>
+          <a href="download.html">System Reqs</a>
+        </div>
+        <div class="footer-col">
+          <h4>Community</h4>
+          <a href="feedback.html">Feedback</a>
+          <a href="feedback.html">Rate the Game</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Platform Slayer. All assets licensed under <a href="#" class="credits-link">CC0</a>. 
+        Sprites by analogStudios_ &bull; Music by Sofia Thirslund &bull; Built with Godot Engine</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

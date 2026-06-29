@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Platform Slayer</title>
+  <meta name="description" content="Learn about Platform Slayer, a retro-inspired 2D platformer built with Godot 4.6. Discover the game's features, engine, and creative team.">
+  <link rel="icon" type="image/png" href="images/knight.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-particles"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/knight.png" alt="Platform Slayer Knight">
+        <span>Platform Slayer</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="story.html">Story</a>
+        <a href="gameplay.html">Gameplay</a>
+        <a href="download.html">Download</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="download.html" class="nav-download-btn" data-download>⬇ Download</a>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1>About the Game</h1>
+    <p>The story behind Platform Slayer and the team that built it</p>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="story-layout reveal">
+        <div class="story-text">
+          <span class="chapter">What is Platform Slayer?</span>
+          <h2 style="background: var(--gradient-primary); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">A Retro Platformer Adventure</h2>
+          <p>Platform Slayer is a classic 2D side-scrolling platformer built with the Godot 4.6 game engine. You play as a brave pixel knight navigating through treacherous platforms, dodging deadly slime enemies, and collecting golden coins scattered throughout beautifully crafted levels.</p>
+          <p>The game features smooth character animations including idle, run, roll, hit, and death states. Every jump feels satisfying, every coin collected triggers a rewarding sound effect, and every encounter with a slime keeps you on the edge of your seat.</p>
+        </div>
+        <div class="story-image">
+          <img src="images/features_showcase.jpg" alt="Platform Slayer Features">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <h2 class="section-title reveal">Game Highlights</h2>
+      <p class="section-subtitle reveal">What makes Platform Slayer special</p>
+
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">🎮</div>
+          <h3>Built with Godot 4.6</h3>
+          <p>Powered by the latest Godot engine with Forward Plus rendering, Jolt Physics, and D3D12 support for silky smooth performance.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🎨</div>
+          <h3>Hand-Crafted Pixel Art</h3>
+          <p>Beautiful 16×16 pixel art sprites by analogStudios_ and RottingPixels, featuring seasonal themes and vibrant colors.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🔊</div>
+          <h3>Immersive Audio</h3>
+          <p>Original sound effects for jumping, coin collecting, explosions, and power-ups. Plus an adventure soundtrack by Sofia Thirslund.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🕹️</div>
+          <h3>Responsive Controls</h3>
+          <p>Tight, responsive movement with arrow keys or WASD. Jump with spacebar. Simple to learn, satisfying to master.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">💀</div>
+          <h3>Kill Zones & Danger</h3>
+          <p>Deadly areas with dramatic slow-motion death effects. Fall into a killzone and watch time slow as you respawn.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">📊</div>
+          <h3>Score Tracking</h3>
+          <p>Real-time coin counter keeps track of your collection progress. Compete with yourself for the highest score!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <h2 class="section-title reveal">Credits & Attribution</h2>
+      <p class="section-subtitle reveal">The talented creators behind the assets</p>
+      
+      <div class="features-grid" style="max-width: 800px; margin: 0 auto;">
+        <div class="feature-card reveal">
+          <div class="feature-icon">🖌️</div>
+          <h3>Sprites</h3>
+          <p><strong>analogStudios_</strong> — Knight, Slime, Platforms & Coins<br>
+          <strong>RottingPixels</strong> — World Tileset & Fruits</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🎵</div>
+          <h3>Audio</h3>
+          <p><strong>Brackeys & Asbjørn Thirslund</strong> — Sound Effects<br>
+          <strong>Brackeys & Sofia Thirslund</strong> — Music</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🔤</div>
+          <h3>Fonts</h3>
+          <p><strong>Jayvee Enaguas (HarvettFox96)</strong> — Pixel Operator Font</p>
+        </div>
+      </div>
+      <p class="reveal" style="text-align: center; margin-top: 32px; color: var(--text-muted); font-size: 0.9rem;">All assets are licensed under <strong style="color: var(--accent-green);">Creative Commons Zero (CC0)</strong></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="images/knight.png" alt="Platform Slayer">
+            <span>Platform Slayer</span>
+          </a>
+          <p>A retro-inspired 2D platformer built with Godot 4.6. Slash slimes, collect coins, and conquer platforms!</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="story.html">Story</a>
+          <a href="gameplay.html">Gameplay</a>
+        </div>
+        <div class="footer-col">
+          <h4>Download</h4>
+          <a href="download.html">Windows (.exe)</a>
+          <a href="download.html">System Reqs</a>
+        </div>
+        <div class="footer-col">
+          <h4>Community</h4>
+          <a href="feedback.html">Feedback</a>
+          <a href="feedback.html">Rate the Game</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Platform Slayer. All assets licensed under <a href="#" class="credits-link">CC0</a>. 
+        Sprites by analogStudios_ &bull; Music by Sofia Thirslund &bull; Built with Godot Engine</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

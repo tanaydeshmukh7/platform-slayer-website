@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback — Platform Slayer</title>
+  <meta name="description" content="Share your feedback about Platform Slayer! Rate the game, report bugs, and help us improve.">
+  <link rel="icon" type="image/png" href="images/knight.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-particles"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/knight.png" alt="Platform Slayer Knight">
+        <span>Platform Slayer</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="story.html">Story</a>
+        <a href="gameplay.html">Gameplay</a>
+        <a href="download.html">Download</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="download.html" class="nav-download-btn" data-download>⬇ Download</a>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1>Feedback</h1>
+    <p>Your opinion helps us make Platform Slayer even better</p>
+  </header>
+
+  <section class="section feedback-section">
+    <div class="container">
+      <h2 class="section-title reveal">Share Your Experience</h2>
+      <p class="section-subtitle reveal">Tell us what you loved, what we can improve, and any bugs you encountered</p>
+
+      <form class="feedback-form reveal" id="feedbackForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="playerName">Your Name</label>
+            <input type="text" id="playerName" name="name" placeholder="Enter your name" required>
+          </div>
+          <div class="form-group">
+            <label for="playerEmail">Email (Optional)</label>
+            <input type="email" id="playerEmail" name="email" placeholder="your@email.com">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Rate the Game</label>
+          <div class="rating-stars">
+            <label data-value="5" for="star5">⭐</label>
+            <input type="radio" name="rating" id="star5" value="5">
+            <label data-value="4" for="star4">⭐</label>
+            <input type="radio" name="rating" id="star4" value="4">
+            <label data-value="3" for="star3">⭐</label>
+            <input type="radio" name="rating" id="star3" value="3">
+            <label data-value="2" for="star2">⭐</label>
+            <input type="radio" name="rating" id="star2" value="2">
+            <label data-value="1" for="star1">⭐</label>
+            <input type="radio" name="rating" id="star1" value="1">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="feedbackType">Feedback Type</label>
+          <select id="feedbackType" name="type" required>
+            <option value="" disabled selected>Select a category...</option>
+            <option value="general">General Feedback</option>
+            <option value="bug">Bug Report</option>
+            <option value="feature">Feature Request</option>
+            <option value="gameplay">Gameplay Suggestion</option>
+            <option value="art">Art & Design</option>
+            <option value="audio">Audio & Music</option>
+            <option value="difficulty">Difficulty Balance</option>
+            <option value="praise">Just Want to Say Thanks!</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="favoriteFeature">Favorite Part of the Game</label>
+          <select id="favoriteFeature" name="favorite">
+            <option value="" disabled selected>What did you enjoy most?</option>
+            <option value="combat">Knight Combat & Movement</option>
+            <option value="enemies">Slime Enemies</option>
+            <option value="coins">Coin Collecting</option>
+            <option value="platforms">Platform Design</option>
+            <option value="music">Music & Sound Effects</option>
+            <option value="art">Pixel Art Style</option>
+            <option value="challenge">The Challenge</option>
+            <option value="everything">Everything!</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="feedbackMessage">Your Feedback</label>
+          <textarea id="feedbackMessage" name="message" placeholder="Tell us about your experience playing Platform Slayer. What did you love? What could be better? Any bugs?" required></textarea>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="playTime">How Long Did You Play?</label>
+            <select id="playTime" name="playtime">
+              <option value="" disabled selected>Select...</option>
+              <option value="<15min">Less than 15 minutes</option>
+              <option value="15-30min">15-30 minutes</option>
+              <option value="30-60min">30-60 minutes</option>
+              <option value="1hr+">More than 1 hour</option>
+              <option value="still-playing">Still playing!</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="recommend">Would You Recommend?</label>
+            <select id="recommend" name="recommend">
+              <option value="" disabled selected>Select...</option>
+              <option value="definitely">Definitely Yes!</option>
+              <option value="probably">Probably Yes</option>
+              <option value="maybe">Maybe</option>
+              <option value="no">Not Yet</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; margin-top: 8px;">
+          📨 Submit Feedback
+        </button>
+      </form>
+
+      <div class="form-success" id="formSuccess">
+        <div class="icon">🎉</div>
+        <h3>Thank You, Brave Slayer!</h3>
+        <p>Your feedback has been received. It helps us forge an even better adventure!</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="images/knight.png" alt="Platform Slayer">
+            <span>Platform Slayer</span>
+          </a>
+          <p>A retro-inspired 2D platformer built with Godot 4.6. Slash slimes, collect coins, and conquer platforms!</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="story.html">Story</a>
+          <a href="gameplay.html">Gameplay</a>
+        </div>
+        <div class="footer-col">
+          <h4>Download</h4>
+          <a href="download.html">Windows (.exe)</a>
+          <a href="download.html">System Reqs</a>
+        </div>
+        <div class="footer-col">
+          <h4>Community</h4>
+          <a href="feedback.html">Feedback</a>
+          <a href="feedback.html">Rate the Game</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Platform Slayer. All assets licensed under <a href="#" class="credits-link">CC0</a>. 
+        Sprites by analogStudios_ &bull; Music by Sofia Thirslund &bull; Built with Godot Engine</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

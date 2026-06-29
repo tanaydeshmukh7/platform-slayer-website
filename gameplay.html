@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gameplay — Platform Slayer</title>
+  <meta name="description" content="Learn how to play Platform Slayer. Master the controls, understand the mechanics, and become the ultimate slime slayer.">
+  <link rel="icon" type="image/png" href="images/knight.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-particles"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/knight.png" alt="Platform Slayer Knight">
+        <span>Platform Slayer</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="story.html">Story</a>
+        <a href="gameplay.html">Gameplay</a>
+        <a href="download.html">Download</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="download.html" class="nav-download-btn" data-download>⬇ Download</a>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1>How to Play</h1>
+    <p>Master the controls and become the ultimate platform slayer</p>
+  </header>
+
+  <!-- Controls -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Controls</h2>
+      <p class="section-subtitle reveal">Simple to learn, rewarding to master</p>
+
+      <div class="controls-grid">
+        <div class="control-card reveal">
+          <div class="key-badge">← →</div>
+          <h4>Move Left / Right</h4>
+          <p>Use arrow keys to move your knight across platforms</p>
+        </div>
+        <div class="control-card reveal">
+          <div class="key-badge">A D</div>
+          <h4>Alternative Move</h4>
+          <p>WASD controls also supported for movement</p>
+        </div>
+        <div class="control-card reveal">
+          <div class="key-badge">SPACE</div>
+          <h4>Jump</h4>
+          <p>Press spacebar to jump. Only works when on the ground!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Game Mechanics -->
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <h2 class="section-title reveal">Game Mechanics</h2>
+      <p class="section-subtitle reveal">Understand the world of Platform Slayer</p>
+
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">🏃</div>
+          <h3>Movement Physics</h3>
+          <p>The knight moves at 130 pixels/sec with gravity-based physics. Momentum carries you — stop pressing a direction and you'll decelerate smoothly to a halt.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🦘</div>
+          <h3>Jumping</h3>
+          <p>A powerful jump velocity of -350 launches you high into the air. You can only jump when standing on solid ground — no double jumps here! Time your leaps carefully.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">👾</div>
+          <h3>Enemy AI</h3>
+          <p>Slimes patrol platforms using raycasts. When they hit a wall on the right, they reverse left, and vice versa. They never stop — you must time your moves around them.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🪙</div>
+          <h3>Coin System</h3>
+          <p>Touch a coin to collect it. Each coin adds +1 to your score counter. A satisfying pickup animation plays and a "cha-ching" sound effect rewards your collection.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">💀</div>
+          <h3>Kill Zones</h3>
+          <p>Fall off a platform or touch a deadly zone, and time slows to 50% for a dramatic death effect. Your collision is removed, and after a brief timer, the scene reloads.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🎭</div>
+          <h3>Animations</h3>
+          <p>The knight has 5 animation states: Idle (when still), Run (when moving), Jump (when airborne). The sprite flips horizontally based on your direction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tips -->
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <h2 class="section-title reveal">Pro Tips</h2>
+      <p class="section-subtitle reveal">Strategies from veteran slayers</p>
+
+      <div class="story-timeline reveal">
+        <div class="timeline-item">
+          <h3>Watch the Slime Patterns</h3>
+          <p>Every slime follows a predictable patrol route between two walls. Watch their pattern for a full cycle before attempting to pass. Patience is your greatest weapon.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Edge Jumping</h3>
+          <p>You get maximum distance by jumping right at the edge of a platform. The knight can only jump while on the floor, so make every jump count!</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Coin Routes</h3>
+          <p>Some coins are placed in risky positions. Plan a route through the level that collects coins efficiently. It's better to get all coins in one run than to backtrack.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Use Momentum</h3>
+          <p>The knight has deceleration physics — you'll slide slightly when you stop. Use this to your advantage on tricky platforms by tapping the movement key briefly.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Listen to the Audio Cues</h3>
+          <p>The game provides audio feedback: coin sounds when collecting, hurt sounds when hit, and a power-up chime for special items. These cues can help you react faster.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots -->
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <h2 class="section-title reveal">In Action</h2>
+      <p class="section-subtitle reveal">See the gameplay in these screenshots</p>
+
+      <div class="gallery-grid reveal">
+        <div class="gallery-item">
+          <img src="images/gameplay_screenshot.jpg" alt="Gameplay Action">
+          <div class="gallery-label">Platforming Action</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/features_showcase.jpg" alt="Game Features">
+          <div class="gallery-label">Characters & Items</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section download-section">
+    <div class="container">
+      <div class="download-card reveal">
+        <div class="download-icon">🕹️</div>
+        <h2>Ready to Play?</h2>
+        <p>You've learned the moves. Now put them into action!</p>
+        <a href="download.html" class="btn-primary" data-download>⬇ Download & Play</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="images/knight.png" alt="Platform Slayer">
+            <span>Platform Slayer</span>
+          </a>
+          <p>A retro-inspired 2D platformer built with Godot 4.6. Slash slimes, collect coins, and conquer platforms!</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="story.html">Story</a>
+          <a href="gameplay.html">Gameplay</a>
+        </div>
+        <div class="footer-col">
+          <h4>Download</h4>
+          <a href="download.html">Windows (.exe)</a>
+          <a href="download.html">System Reqs</a>
+        </div>
+        <div class="footer-col">
+          <h4>Community</h4>
+          <a href="feedback.html">Feedback</a>
+          <a href="feedback.html">Rate the Game</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Platform Slayer. All assets licensed under <a href="#" class="credits-link">CC0</a>. 
+        Sprites by analogStudios_ &bull; Music by Sofia Thirslund &bull; Built with Godot Engine</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
