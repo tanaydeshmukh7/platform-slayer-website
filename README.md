@@ -107,19 +107,19 @@ platform-slayer-website/
 ├── script.js               # Animations, particles & interactions
 ├── PixelOperator8.ttf      # Game font (Regular)
 ├── PixelOperator8-Bold.ttf # Game font (Bold)
-└── images/
-    ├── knight.png           # Knight sprite sheet
-    ├── slime_green.png      # Green slime sprite
-    ├── slime_purple.png     # Purple slime sprite
-    ├── coin.png             # Gold coin sprite
-    ├── fruit.png            # Fruit power-ups
-    ├── platforms.png        # Platform tiles
-    ├── world_tileset.png    # World tileset
-    ├── hero_banner.jpg      # Hero banner image
-    ├── gameplay_screenshot.jpg
-    ├── story_scene.jpg
-    └── features_showcase.jpg
+└── images/                 # Game assets and UI images
 ```
+
+## 🛠️ Website Development
+
+This repository hosts the official landing page for **Platform Slayer**. It is built using pure HTML, CSS, and Vanilla JavaScript.
+
+### Running Locally
+To run the website locally:
+1. Clone the repository: `git clone https://github.com/tanaydeshmukh7/platform-slayer-website.git`
+2. Open the project folder.
+3. Launch a local web server (e.g., using VS Code's **Live Server** extension, or Python's `python -m http.server`).
+4. Open `index.html` in your browser.
 
 ## 🙏 Credits & Attribution
 
